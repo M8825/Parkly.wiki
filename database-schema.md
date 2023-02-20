@@ -1,0 +1,30 @@
+# Database Schema
+
+## Spot
+```JSON
+{
+    "street": "514 E 82nd St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10028",
+    "size": "SUV",
+    "accessibility": "true",
+    "owner": {
+        "_id": "43128u41324",
+    }
+}
+```
+- `owner` is referencing `User`
+
+
+## User
+```JSON
+{
+    "email": "johndoe@example.com",
+    "username": "johndoe",
+    "password": "password"
+}
+```
+
+## Reservation
+TODO: 
