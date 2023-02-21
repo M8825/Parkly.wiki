@@ -3,6 +3,7 @@
 ## Spot
 ```JSON
 {
+    "_id": 18934u71
     "street": "514 E 82nd St",
     "city": "New York",
     "state": "NY",
@@ -23,6 +24,7 @@
 ## User
 ```JSON
 {
+    "_id": 1980237489012374
     "email": "johndoe@example.com",
     "firstName": "Joe",
     "lastName": "Doe",
