@@ -9,8 +9,11 @@
     "zip": "10028",
     "size": "SUV",
     "accessibility": "true",
+    "rating": "4.6",
     "owner": {
         "_id": "43128u41324",
+        "firstName": "Kyle",
+        "lastName": "Ginzburg"
     }
 }
 ```
