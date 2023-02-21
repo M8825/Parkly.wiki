@@ -24,8 +24,10 @@
 ```JSON
 {
     "email": "johndoe@example.com",
-    "username": "johndoe",
-    "password": "password"
+    "firstName": "Joe",
+    "lastName": "Doe",
+    "password": "password",
+    "phoneNumber": 5555555555
 }
 ```
 
