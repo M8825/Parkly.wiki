@@ -11,7 +11,7 @@
     "state": "NY",
     "zip": "10028",
     "size": "SUV",
-    "accessibility": "true",
+    "accessible": "true",
     "rating": "4.6",
     "owner": {
         "_id": "43128u41324",
