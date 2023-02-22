@@ -4,6 +4,8 @@
 ```JSON
 {
     "_id": 18934u71
+    "title": "A cool spot for cool people",
+    "description": "Enjoy this perfect spot for a low price. I could talk about it for hours. You are all lucky I am sharing it with you."
     "street": "514 E 82nd St",
     "city": "New York",
     "state": "NY",
