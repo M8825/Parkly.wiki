@@ -12,7 +12,7 @@
     "zip": "10028",
     "size": "SUV",
     "accessible": "true",
-    "rate": 40
+    "rate": "40.5"
     "rating": "4.6",
     "owner": {
         "_id": "43128u41324",
