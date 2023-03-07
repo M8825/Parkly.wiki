@@ -17,10 +17,20 @@
         "_id": "43128u41324",
         "firstName": "Kyle",
         "lastName": "Ginzburg"
+    },
+    "coordinates": {
+      "lat": 45,
+      "long": 45
     }
+    "imageUrls": ["example.com/1328047adsfg", "example.com/apsidouf9820374"]
 }
 ```
 - `owner` is referencing `User`
+- `address size accessible zip state title` are null false
+- `zip` must be only 5 characters
+- `title` must between 5 and 60 characters
+- `description` must be under 400 characters
+- `state` must be only 5 characters
 
 
 ## User
